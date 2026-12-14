@@ -85,3 +85,5 @@ npm run smoke       # builds, launches headless, waits for SPECTER_SMOKE_OK
 - **Audio capture is Windows-first.** Loopback via `getDisplayMedia` is a Windows feature; on macOS you'd tap system audio with a virtual device (BlackHole) or a helper like Cluely's `audiotee` — the lane architecture is ready for it, mic capture already works everywhere.
 - **VAD is energy-based.** Cluely ships Silero (ONNX). Adaptive-RMS handles normal meeting conditions; swapping in Silero via `@ricky0123/vad-web` is a drop-in upgrade if you need it.
 - **Respect the room.** Capture-exclusion hides the overlay from *software* sharing — it does not make cheating undetectable to proctoring software, cameras, or other humans. This project exists to study the architecture; use it for notes, accessibility, and meeting copiloting.
+
+
